@@ -8,7 +8,7 @@
     "lib": "^4.2.0",
     "react": "^16.13.1",
     "react-dom": "^16.13.1",
-    "uuid": "^8.1.0"
+    "uuid": "^14.0.0"
   },
   "scripts": {
     "start-list": "parcel samples/list/*",
